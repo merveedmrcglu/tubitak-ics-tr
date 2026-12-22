@@ -17,3 +17,5 @@ Program results.json dosyasına her ölçüt için sırasıyla ortalama, örnek 
 - agreement.csv sanal jüri puanlarını içerir. quality yapılandırılmış 30 rapor, rag ayrı 60 serbest metindir. Alfa sıralı ölçekte hesaplanır.
 
 Sanal değerlendirme uzman doğrulaması yerine geçmez.
+
+Ek yapılandırılmış deney için python structured.py komutunu çalıştırın. structured.csv içinde yeniden numaralandırılan her alarm çifti için iki koşul ve üç sanal değerlendirme vardır. rag sütununda 1 kaynaklı, 0 kaynaksız anlamına gelir. Ana puan açıklık, teknik doğruluk ve ilk kontrol yararının ortalamasıdır. İddia sayımında üstveriyi değerlendirme biçimi jüri oturumlarına göre değişmiştir. Bu deneydeki metinler ana rapor yönteminden ve serbest metin deneyinden ayrıdır.
