@@ -1,0 +1,17 @@
+work/
+*.npz
+*.pt
+*.gguf
+*.jsonl
+**/Ek_Dogrulama/
+**/vendor/
+**/local_llm_runtime/
+**/vk13170/
+**/__pycache__/
+**/*RESEARCHER_ONLY*
+outputs/**/*.json
+!outputs/**/morris_model_extensions_results.json
+!outputs/**/attck_ics_docs.json
+!outputs/**/components.json
+outputs/**/*.csv
+!outputs/**/Morris_ATTCK_Aday_Esleme.csv

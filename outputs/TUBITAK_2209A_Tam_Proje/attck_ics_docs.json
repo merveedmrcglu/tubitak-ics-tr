@@ -1,0 +1,50 @@
+[
+  {
+    "id": "T0831",
+    "name": "Manipulation of Control",
+    "description": "Endüstriyel ortamda kontrol davranışının manipüle edilmesi. Bir ölçüm sapması tek başına bu tekniğin gerçekleştiğini kanıtlamaz; kontrol mesajı ve süreç etkisi birlikte doğrulanmalıdır.",
+    "source": "https://attack.mitre.org/techniques/T0831/"
+  },
+  {
+    "id": "T0836",
+    "name": "Modify Parameter",
+    "description": "Süreç veya kontrol cihazı parametrelerinin değiştirilmesi. Morris ölçümleri tek başına parametrenin yetkisiz biçimde değiştirildiğini kanıtlamaz.",
+    "source": "https://attack.mitre.org/techniques/T0836/"
+  },
+  {
+    "id": "T0814",
+    "name": "Denial of Service",
+    "description": "Bir ICS bileşeninin veya iletişimin kullanılabilirliğini bozma. Veri kümesinde hizmet kesintisi kanıtı ve uzman senaryo eşleşmesi ayrıca gerekir.",
+    "source": "https://attack.mitre.org/techniques/T0814/"
+  },
+  {
+    "id": "T0846",
+    "name": "Remote System Discovery",
+    "description": "Uzak sistem veya cihazların keşfedilmesi. Yalnız ağ alanlarındaki sıra dışılık bu tekniğin doğrulanması için yeterli değildir.",
+    "source": "https://attack.mitre.org/techniques/T0846/"
+  },
+  {
+    "id": "T1692.001",
+    "name": "Command Message",
+    "description": "ICS ortamında komut mesajının kullanımı. Modbus komut alanı bir aday bağlam sağlar; saldırı tekniği uzman tarafından senaryoya göre doğrulanmalıdır.",
+    "source": "https://attack.mitre.org/techniques/T1692/001/"
+  },
+  {
+    "id": "T1692.002",
+    "name": "Reporting Message",
+    "description": "ICS ortamında raporlama mesajının kullanımı. Yanıt alanının olağandışı olması tek başına sahte raporlama mesajını kanıtlamaz.",
+    "source": "https://attack.mitre.org/techniques/T1692/002/"
+  },
+  {
+    "id": "T0886",
+    "name": "Remote Services",
+    "description_tr": "MITRE ATT&CK for ICS, uzak hizmetlerin varlıklar ve ağ kesimleri arasında hareket veya uzaktan erişim için kullanılabileceğini açıklar. Morris veri kümesindeki Modbus alanları tek başına uzaktan hizmet kullanıldığını göstermediğinden doğrudan eşleştirme yapılamaz.",
+    "source": "https://attack.mitre.org/techniques/T0886/"
+  },
+  {
+    "id": "T0859",
+    "name": "Valid Accounts",
+    "description_tr": "MITRE ATT&CK for ICS, geçerli kullanıcı veya hizmet hesabı bilgilerinin kötüye kullanılmasını bu teknik altında ele alır. Morris New Gas Pipeline veri kümesinde kullanıcı kimlik doğrulama kayıtları olmadığından bu teknik bu veriden doğrulanamaz.",
+    "source": "https://attack.mitre.org/techniques/T0859/"
+  }
+]

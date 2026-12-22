@@ -1,0 +1,18 @@
+[
+ "address • Adres",
+ "function • İşlem kodu",
+ "length • Mesaj uzunluğu",
+ "setpoint • Hedef değer",
+ "gain • Kazanç",
+ "reset rate • Sıfırlama hızı",
+ "deadband • Ölü bant",
+ "cycle time • Çevrim süresi",
+ "rate • Kontrol hızı",
+ "system mode • Çalışma modu",
+ "control scheme • Kontrol düzeni",
+ "pump • Pompa",
+ "solenoid • Solenoid vana",
+ "pressure measurement • Basınç ölçümü",
+ "crc rate • CRC oranı",
+ "command response • Komut veya yanıt"
+]

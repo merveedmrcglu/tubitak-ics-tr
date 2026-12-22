@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "name": "Ağ",
+      "params": {
+        "n_estimators": 350,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "min_child_weight": 1,
+        "subsample": 0.85,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 3,
+        "scale_pos_weight": 1,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 4,
+        "random_state": 2026
+      },
+      "threshold": 0.3180187937458893
+    },
+    {
+      "name": "Süreç",
+      "params": {
+        "n_estimators": 350,
+        "max_depth": 8,
+        "learning_rate": 0.05,
+        "min_child_weight": 1,
+        "subsample": 0.85,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 3,
+        "scale_pos_weight": 1,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 4,
+        "random_state": 2026
+      },
+      "threshold": 0.3095892369747162
+    },
+    {
+      "name": "Füzyon",
+      "params": {
+        "n_estimators": 350,
+        "max_depth": 8,
+        "learning_rate": 0.05,
+        "min_child_weight": 1,
+        "subsample": 0.85,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 3,
+        "scale_pos_weight": 1,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": 4,
+        "random_state": 2026
+      },
+      "threshold": 0.3793865740299225
+    }
+  ]
+}
